@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "app-financeiro-new",
-    "slug": "app-financeiro-new",
+    "name": "App Financeiro",
+    "slug": "app-financeiro",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -12,7 +12,8 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.app-financeiro"
     },
     "android": {
       "adaptiveIcon": {
@@ -25,6 +26,14 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      [
+        "@react-native-google-signin/google-signin",
+        {
+          "iosUrlScheme": "com.googleusercontent.apps.918177665772-0m7r8iufnmeunaqmu3834dpftloibns7"
+        }
+      ]
+    ]
   }
 }
